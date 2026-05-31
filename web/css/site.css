@@ -1,0 +1,234 @@
+/* ==========================================
+   LIBRERÍA MERO - ESTILOS PERSONALIZADOS
+   ========================================== */
+
+/* Fondo general y reset de espacios incómodos en la app */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    /* Tipografía elegante para libros */
+    color: #1a1a1a;
+    background-color: #ffffff;
+}
+
+/* Ajuste del contenedor principal de Yii */
+main>.container {
+    padding: 56px 0 0 0 !important;
+    /* Quita paddings laterales para que el banner sea full-width */
+    max-width: 100% !important;
+}
+
+/* HERO BANNER SECTION */
+.hero-banner {
+    width: 100%;
+    min-height: 80vh; /* Incrementado de 520px a 80vh para darle gran altura visual */
+    background-color: #0b251e; /* Verde oscuro de respaldo */
+    
+    /* Gradiente optimizado combinado con la ilustración abstracta */
+    background-image: linear-gradient(135deg, rgba(11,37,30,0.9) 25%, rgba(20,50,40,0.65) 100%), 
+                      url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1200');
+    background-size: cover;
+    background-position: center 25%; /* Desplaza sutilmente el encuadre de la imagen hacia abajo */
+    position: relative;
+    padding: 120px 0; /* Incrementado de 60px a 120px para expandir el contenedor verticalmente */
+}
+
+.hero-container {
+    max-width: 1200px !important;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #cbd5e1;
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 480px;
+}
+
+.btn-explorar {
+    background-color: #0f4c3a;
+    /* Tono verde esmeralda del botón */
+    border: 1px solid #145f49;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-explorar:hover {
+    background-color: #145f49;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* SECCIÓN SUSCRIPCIÓN Y BENEFICIOS */
+.comunidad-section {
+    background-color: #f4f6fa;
+    /* Fondo gris claro azulado de la imagen */
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 80px 0 !important;
+}
+
+.comunidad-section .container {
+    max-width: 1200px !important;
+}
+
+.section-title {
+    font-family: 'Georgia', serif;
+    color: #121e2a;
+}
+
+.subscription-form input {
+    border-radius: 2px;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+}
+
+.subscription-form input:focus {
+    border-color: #121e2a;
+    box-shadow: none;
+}
+
+.btn-suscribir {
+    background-color: #121e2a;
+    /* Azul noche muy oscuro */
+    color: #ffffff;
+    border-radius: 2px;
+    border: none;
+    font-size: 0.95rem;
+    transition: background 0.2s ease;
+}
+
+.btn-suscribir:hover {
+    background-color: #1d2f41;
+    color: #ffffff;
+}
+
+/* TARJETAS DE BENEFICIOS */
+.card-beneficio {
+    background-color: #fbfbfd;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 4px;
+}
+
+.card-beneficio .icon-wrapper svg {
+    color: #0f4c3a;
+    /* Mismo tono verde esmeralda para consistencia */
+}
+
+/* ==========================================
+   DISEÑO ADAPTADO PARA EL FOOTER (layouts/main.php)
+   ========================================== */
+.footer {
+    background-color: #ffffff !important;
+    border-top: 1px solid #e5e7eb;
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 40px 0;
+    height: auto !important;
+    /* Permite que crezca según las columnas */
+}
+
+/* ==========================================
+   ESTILOS PREMIUM PARA EL FORMULARIO DE LOGIN
+   ========================================== */
+
+/* Contenedor principal del Login para centrado en pantalla */
+.site-login {
+    min-height: calc(100vh - 250px);
+    /* Centra verticalmente descontando nav y footer */
+    padding: 40px 15px;
+    background-color: #f8fafc;
+    /* Fondo grisáceo limpio */
+}
+
+/* Tarjeta contenedora del formulario */
+.login-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0 !important;
+}
+
+/* Título estilizado con la tipografía de la marca */
+.login-brand-title {
+    font-family: 'Georgia', serif;
+    color: #0b1520;
+    /* Azul noche */
+    font-size: 2rem;
+    margin-bottom: 4px;
+}
+
+/* Ajustes de inputs minimalistas */
+.login-input {
+    font-family: system-ui, -apple-system, sans-serif;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    color: #334155;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Estado de foco del input (simula el verde esmeralda del catálogo) */
+.login-input:focus {
+    border-color: #0f4c3a !important;
+    box-shadow: 0 0 0 3px rgba(15, 76, 58, 0.15) !important;
+}
+
+/* Checkbox personalizado */
+.login-checkbox .form-check-input:checked {
+    background-color: #0f4c3a;
+    border-color: #0f4c3a;
+}
+
+.login-checkbox .form-check-input:focus {
+    box-shadow: 0 0 0 3px rgba(15, 76, 58, 0.15);
+    border-color: #0f4c3a;
+}
+
+/* Botón de enviar con el color corporativo verde */
+.btn-login-submit {
+    background-color: #0f4c3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-login-submit:hover,
+.btn-login-submit:focus {
+    background-color: #0b372a;
+    color: #ffffff;
+}
+
+.btn-login-submit:active {
+    transform: scale(0.98);
+}
+
+/* Caja de ayuda con las credenciales */
+.login-help-box {
+    background-color: #f1f5f9;
+    border: 1px dashed #cbd5e1;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Color Verde Esmeralda Corporativo Mero */
+.btn-mero-create {
+    background-color: #0f4c3a !important;
+    border-color: #0f4c3a !important;
+    color: #ffffff !important; /* Texto siempre blanco */
+}
+
+.btn-mero-create:hover, .btn-mero-create:focus, .btn-mero-create:active {
+    background-color: #0a3327 !important;
+    border-color: #0a3327 !important;
+    color: #ffffff !important;
+}
